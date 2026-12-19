@@ -1,0 +1,5 @@
+{
+  "name": "shavon-hq-theme",
+  "owner": { "name": "The Notaryous LLC" },
+  "plugins": [{ "name": "shavon-hq", "source": "./" }]
+}
